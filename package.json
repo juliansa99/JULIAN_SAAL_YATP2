@@ -1,0 +1,26 @@
+{
+  "name": "julian_saal_yatp2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type":"module",
+  "scripts": {
+    "start": "node .",
+    "dev": "node --watch .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juliansa99/JULIAN_SAAL_YATP2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/juliansa99/JULIAN_SAAL_YATP2/issues"
+  },
+  "homepage": "https://github.com/juliansa99/JULIAN_SAAL_YATP2#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
